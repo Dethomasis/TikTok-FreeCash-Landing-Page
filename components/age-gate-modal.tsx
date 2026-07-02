@@ -7,8 +7,7 @@ interface AgeGateModalProps {
 
 export function AgeGateModal({ isOpen, onClose }: AgeGateModalProps) {
   const handleRedirect = () => {
-    const finalUrl =
-      "https://swiftvisitlog.com/cf/r/6a42f9b5c1d0850012133eeb?ad_id={{ad.id}}&adset_id={{adset.id}}&campaign_id={{campaign.id}}&ad_name={{ad.name}}&adset_name={{adset.name}}&campaign_name={{campaign.name}}&source={{site_source_name}}&placement={{placement}}&click_id={{click.id}}&em={{email}}"
+    const finalUrl = "https://trksy.org/aff_c?tl_id=66b81cc5"
     window.location.href = finalUrl
   }
 
